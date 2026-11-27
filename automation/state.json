@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "status": "completed",
+  "status": "running",
   "provider_attempts": [
     {
       "url": "https://www.football-data.co.uk/mmz4281/2526/all-euro-data-2025-2026.xlsx",
@@ -69,8 +69,8 @@
     "at": "2026-11-14T10:25:14.426426+00:00",
     "workflow_run_id": "43585148199"
   },
-  "last_attempt_at": "2026-11-20T16:13:31.876214+00:00",
-  "workflow_run_id": "44771059705",
+  "last_attempt_at": "2026-11-27T17:30:26.137743+00:00",
+  "workflow_run_id": "46042263507",
   "promoted_web": {
     "schema": 1,
     "format": "pitchops-web-gzip-v1",
