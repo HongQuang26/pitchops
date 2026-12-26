@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "status": "running",
+  "status": "completed",
   "provider_attempts": [
     {
       "url": "https://www.football-data.co.uk/mmz4281/2526/all-euro-data-2025-2026.xlsx",
@@ -51,12 +51,12 @@
       "time": 1798295542.5190134
     }
   ],
-  "last_success_at": "2026-12-19T13:42:02.895821+00:00",
+  "last_success_at": "2026-12-26T14:32:40.170404+00:00",
   "last_success": {
-    "run_id": "20261219T134150Z-938da67e4c",
-    "code_commit": "aec34fe9e9c8716ae023595dd390014e77b3eb7f",
-    "training_through": "2026-12-14",
-    "matches": 2457,
+    "run_id": "20261226T143227Z-c26360e5e8",
+    "code_commit": "589273f469c777df8323c27c4136dcd01e56b3c7",
+    "training_through": "2026-12-21",
+    "matches": 2496,
     "selected": "poisson",
     "quality_gate": {
       "approved": true,
@@ -79,9 +79,9 @@
         "probabilities_SP1": true,
         "probabilities_UCL": true
       },
-      "test_log_loss": 1.0305014042703327,
-      "test_baseline_log_loss": 1.070155121629577,
-      "test_matches": 555
+      "test_log_loss": 1.0174688966696734,
+      "test_baseline_log_loss": 1.0584263360684447,
+      "test_matches": 547
     }
   },
   "promoted_model": {
