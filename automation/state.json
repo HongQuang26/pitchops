@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "status": "running",
+  "status": "failed",
   "provider_attempts": [
     {
       "url": "https://www.football-data.co.uk/mmz4281/2526/all-euro-data-2025-2026.xlsx",
@@ -140,6 +140,6 @@
     "asset_url": "https://github.com/HongQuang26/pitchops/releases/download/model-20261226T143227Z-c26360e5e8/web.json.gz",
     "release_url": "https://github.com/HongQuang26/pitchops/releases/tag/model-20261226T143227Z-c26360e5e8"
   },
-  "failed_at": "2026-12-25T14:50:52.108837+00:00",
+  "failed_at": "2027-01-01T15:53:02.954255+00:00",
   "error_type": "RuntimeError"
 }
